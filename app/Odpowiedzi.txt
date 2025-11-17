@@ -1,0 +1,7 @@
+2. Pierwsze uruchomienie aplikacji:	onCreate(), onStart(), onResume()
+Wciśnięcie przycisku Cofnij:	onPause(), onStop(), onDestroy()
+Ponowne uruchomienie aplikacji: onCreate(), onStart(), onResume()
+Wciśnięcie przycisku ekranu głównego Home: onPause(), onStop()
+Powrót do aplikacji z listy ostatnio używanych aplikacji: onRestart(), onStart(), onResume()
+Zmiana orientacji ekranu: onPause(), onStop(), onDestroy(), onCreate(), onStart(), onResume()
+

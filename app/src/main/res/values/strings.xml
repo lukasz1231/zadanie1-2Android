@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">pracownia</string>
+    <string name="trueAnswer">Prawda</string>
+    <string name="falseAnswer">Fałsz</string>
+    <string name="question">Jestem debeściak?</string>
+    <string name="nast_pne">Następne</string>
+    <string name="q1">Czy jesteś kotem?</string>
+    <string name="q2">Lewandowski to najlepszy piłkarz Polski?</string>
+    <string name="q3">Lewandowski powinien być sportowcem roku?</string>
+    <string name="q4">Lewandowski powinien być na różowym oshee?</string>
+    <string name="q5">Lewandowski jest najlepszym kapitanem?</string>
+    <string name="warning_text">Czy na pewno chcesz zobaczyć odpowiedź?</string>
+    <string name="show_answer_button">Pokaż odpowiedź</string>
+    <string name="default_answer">Odpowiedź</string>
+    <string name="hint_button">Podpowiedź</string>
+    <string name="answer_was_shown">Wykorzystano podpowiedź - kliknij guzik Następne</string>
+</resources>
